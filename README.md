@@ -76,3 +76,5 @@ linkedIn-reply-guy/
 - LinkedIn frequently changes its DOM structure. If the Reply button stops appearing, the content script selectors may need updating.
 - The free NVIDIA NIM tier has rate limits (~40 req/min). Normal usage should be well within this.
 - Never auto-post at high volume. LinkedIn detects automation and may restrict your account.
+
+<!-- Updated: 2026-12-02 18:28:27 -->
